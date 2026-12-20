@@ -1,0 +1,36 @@
+﻿feature,source,type,missing_rule,used_in_model,reason,available_at_prediction
+source,both,categorical metadata,Giữ để phân tích sai số; không điền để làm đặc trưng.,no,Đối soát nguồn; không đưa nguồn vào bộ tối thiểu để tránh mô hình học chênh lệch thời kỳ/nguồn.,yes
+batch_id,both,identifier,Giữ nguyên để truy vết; không dùng trong mô hình.,no,Mã lô nhập dữ liệu.,no
+source_file,both,path metadata,Giữ nguyên để truy vết; không dùng trong mô hình.,no,Đường dẫn tệp ứng viên nguồn.,no
+ingest_id,both,identifier,Giữ nguyên để truy vết; không dùng trong mô hình.,no,"Mã dòng nhập liệu, không phải thuộc tính phòng.",no
+source_id,both,identifier,Giữ nguyên để truy vết; không dùng trong mô hình.,no,"Mã tin từ nguồn, không phải thuộc tính phòng.",no
+record_id,both,identifier / join key,Bắt buộc duy nhất để nối; không đưa vào ma trận mô hình.,no,Dùng đối soát một-một với nhãn và tập chia.,no
+source_row,Kaggle only,integer provenance,Có thể thiếu ngoài Kaggle; giữ làm tham chiếu nguồn.,no,Dùng tra tiêu đề gốc Kaggle; không phải đặc trưng phòng.,no
+list_page,Phongtro123 only,integer provenance,Không có ở Kaggle; giữ làm tham chiếu thu thập.,no,Số trang danh sách không phải thuộc tính phòng.,no
+price_raw,both,numeric / target duplicate,Không điền làm đặc trưng; chỉ dùng truy vết giá.,no,Bản giá gốc tương ứng với nhãn; rò rỉ mục tiêu.,no
+area_raw,both,numeric raw input,Dùng giá trị chuẩn hóa `area_m2`; không điền riêng cột này.,no,Dữ liệu diện tích đã chuẩn hóa nằm ở `area_m2`.,conditional
+price_vnd,both,numeric target,Nhãn bắt buộc cho huấn luyện/đánh giá; không dùng làm đầu vào.,no,Giá rao VND/tháng là mục tiêu dự đoán.,no
+area_m2,both,numeric,"Bắt buộc hữu hạn và > 0; báo lỗi đầu vào thiếu/sai, không tự thay bằng 0.",yes,"Đặc trưng số chính, đủ dữ liệu trên hai nguồn.",yes
+price_period_status,both,categorical metadata,Giữ để diễn giải độ chắc chắn đơn vị; không dùng làm đặc trưng.,no,Phân biệt giả định tháng của Kaggle và giá tháng của Phongtro123; có thể mã hóa nguồn.,conditional
+district_raw,both,categorical raw input,Chuẩn hóa theo quy tắc tuần 2 rồi dùng `district`; không tự học từ nhãn thô.,no,Giữ đối soát nhãn gốc; mô hình dùng tên khu vực chuẩn.,conditional
+district,both,categorical,Thiếu/nhãn lạ phải được xử lý rõ trong pipeline; không bỏ dòng âm thầm.,yes,Đặc trưng phân loại chính; giữ riêng nhãn Thủ Đức lịch sử theo chuẩn hóa tuần 2.,yes
+raw_ref,both,path metadata,Giữ để truy vết; không dùng trong mô hình.,no,Tham chiếu CSV/checkpoint nguồn.,no
+ward,Kaggle only,categorical,Giữ thiếu; hiện 16/4.120 tin Kaggle thiếu và Phongtro123 không có trường này.,candidate,Thử nghiệm phụ chỉ trên Kaggle; không điền phường giả cho nguồn còn lại.,conditional
+posted_at_raw,both,text provenance,Giữ nguyên để kiểm tra; dùng ngày chuẩn hóa nếu thử thời gian.,no,Chuỗi gốc có thể là nhãn tương đối hoặc chưa phân tích được.,no
+scraped_at,Phongtro123 only,timestamp metadata,Giữ để truy vết thu thập; Kaggle thiếu; không dùng làm thời điểm đăng.,no,Thời gian thu thập xảy ra sau khi tin được đăng và không phải tín hiệu giá hợp lệ.,no
+room_scope,both,categorical screening metadata,Giữ để truy vết lọc phạm vi; không dùng làm đầu vào.,no,"Nhãn ứng viên loại phòng/khâu tuyển chọn, không phải thuộc tính giá đã chốt.",no
+posted_at,both,date,Giữ thiếu; có thể tách năm/tháng khi ngày hợp lệ và có sẵn tại thời điểm dự đoán.,candidate,Thử nghiệm phụ; dải thời gian của hai nguồn khác nhau nên so sánh trong cùng nguồn/tập con.,conditional
+furnished_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+air_conditioner_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+loft_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+private_bathroom_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+parking_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+balcony_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+kitchen_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+washer_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+fridge_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+free_hours_mention,Phongtro123 only,categorical evidence,"Chỉ `mentioned` hoặc thiếu=chưa rõ; Kaggle thiếu toàn bộ, không coi là không có.",candidate,"Thử nghiệm phụ theo nguồn; số liệu chỉ ghi nhận từ khóa, có thể phủ định.",conditional
+cluster_id,both,identifier / deduplication key,Giữ cho truy vết; dùng `group_id` để tạo fold.,no,"Mã cụm lọc trùng, không đưa vào mô hình.",no
+group_id,both,identifier / fold key,Bắt buộc khi chia fold; tuyệt đối không làm đầu vào mô hình.,no,Giữ các tin cùng nhóm trong một fold để tránh rò rỉ giữa train/validation.,no
+price_per_m2,derived,numeric derived from target,Không tạo trong bảng đặc trưng mô hình.,no,Tính từ `price_vnd / area_m2`; chứa trực tiếp nhãn nên rò rỉ mục tiêu.,no
+needs_range_review,not in clean table,quality / review flag,Không đưa vào mô hình; nếu có ở bảng rà soát thì chỉ để kiểm dữ liệu.,no,Cờ rà soát có thể phụ thuộc điều kiện giá/diện tích hoặc nội dung kiểm tra; không phải đầu vào dự báo ổn định.,no

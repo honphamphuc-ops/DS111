@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "gia_theo_khu_vuc_04",
+  "position": {
+    "x": 780,
+    "y": 124,
+    "z": 4,
+    "width": 540,
+    "height": 99,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTrain"
+                    }
+                  },
+                  "Property": "Số tin train"
+                }
+              },
+              "queryRef": "FactTrain.Số tin train",
+              "nativeQueryRef": "Số tin train"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTrain"
+                    }
+                  },
+                  "Property": "Giá trung vị (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTrain.Giá trung vị (đ/tháng)",
+              "nativeQueryRef": "Giá trung vị (đ/tháng)"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

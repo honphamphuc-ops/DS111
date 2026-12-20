@@ -1,0 +1,5 @@
+﻿stage,source,batch_id,input_rows,excluded_rows,held_rows,merged_rows,output_rows,missing_posted_at,missing_ward,district_count,duplicate_record_id_rows
+day_01_import,kaggle_vietnam_house_rent,kaggle-hcm-v1,5265,0,0,0,5265,103,22,23,0
+day_02_standardize,kaggle_vietnam_house_rent,kaggle-hcm-v1,5265,23,96,0,5146,101,21,23,0
+day_01_import,phongtro123,phongtro123-list-20261215,5000,0,0,0,5000,0,5000,23,0
+day_02_standardize,phongtro123,phongtro123-list-20261215,5000,0,21,0,4979,0,4979,23,0

@@ -1,0 +1,52 @@
+# Môi trường Python, cache và tệp chạy cục bộ
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# Biến môi trường và cấu hình cá nhân
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.bak
+
+# Dữ liệu, bản trích tập và mô hình đã huấn luyện
+/data/
+*.joblib
+*.pkl
+*.pickle
+
+# Power BI: giữ định nghĩa PBIP, bỏ dữ liệu nhúng và cache máy
+*.pbix
+*.pbit
+*.abf
+.pbi/
+
+# Hồ sơ nộp học phần và biên bản cục bộ
+/reports/bao_cao_ds111.docx
+/reports/bao_cao_ds111.pdf
+/reports/thuyet_trinh_ds111.pptx
+/reports/thuyet_trinh_ds111.pdf
+/reports/tuan_08_ngay_01_02.md
+/reports/tuan_08_ngay_05.md
+/reports/ra_soat_sai_so_test.csv
+/reports/tong_ket_tuan_10.md
+/docs/ke-hoach/tuan-10-hoan-thien-bao-cao-slide-demo.md
+
+# Tuần 10: chỉ giữ ba bảng kết quả tổng hợp
+/reports/tuan_10/*
+!/reports/tuan_10/mape_test.csv
+!/reports/tuan_10/do_phu_thuoc_tinh.csv
+!/reports/tuan_10/kiem_tra_8_thuoc_tinh.csv

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "gia_theo_khu_vuc_06",
+  "position": {
+    "x": 640,
+    "y": 236,
+    "z": 6,
+    "width": 680,
+    "height": 489,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimSource"
+                    }
+                  },
+                  "Property": "source_label"
+                }
+              },
+              "queryRef": "DimSource.source_label",
+              "nativeQueryRef": "source_label",
+              "displayName": "Nguồn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDistrict"
+                    }
+                  },
+                  "Property": "district"
+                }
+              },
+              "queryRef": "DimDistrict.district",
+              "nativeQueryRef": "district",
+              "displayName": "Khu vực"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTrain"
+                    }
+                  },
+                  "Property": "Số tin train"
+                }
+              },
+              "queryRef": "FactTrain.Số tin train",
+              "nativeQueryRef": "Số tin train"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTrain"
+                    }
+                  },
+                  "Property": "Diện tích trung vị (m²)"
+                }
+              },
+              "queryRef": "FactTrain.Diện tích trung vị (m²)",
+              "nativeQueryRef": "Diện tích trung vị (m²)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTrain"
+                    }
+                  },
+                  "Property": "Giá trung vị (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTrain.Giá trung vị (đ/tháng)",
+              "nativeQueryRef": "Giá trung vị (đ/tháng)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTrain"
+                    }
+                  },
+                  "Property": "Giá/m² trung vị (đ/m²/tháng)"
+                }
+              },
+              "queryRef": "FactTrain.Giá/m² trung vị (đ/m²/tháng)",
+              "nativeQueryRef": "Giá/m² trung vị (đ/m²/tháng)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bảng giá theo khu vực · tập train'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

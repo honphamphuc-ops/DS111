@@ -1,0 +1,63 @@
+﻿column,source,source_field,type,unit,nullable,rule,example,input_rows,missing_after_mapping
+source,kaggle_vietnam_house_rent,manifest.source,text,,False,Source label from the selected manifest,phongtro123,5265,0
+batch_id,kaggle_vietnam_house_rent,manifest.batch_id,text,,False,Batch label from the manifest,kaggle-hcm-v1,5265,0
+source_file,kaggle_vietnam_house_rent,manifest.csv_path,path,,False,Selected CSV relative to the project root,data/interim/kaggle_hcm_room_candidates.csv,5265,0
+ingest_id,kaggle_vietnam_house_rent,batch_id + input row,text,,False,One-based row number in the selected CSV scoped to its batch,kaggle-hcm-v1_1,5265,0
+source_id,kaggle_vietnam_house_rent,source_id,text,,False,Internal archive ID for Kaggle and platform ID for Phongtro123,hcm-v1-row-00001,5265,0
+record_id,kaggle_vietnam_house_rent,source + source_id,text,,False,Listing ID scoped to its source,kaggle_vietnam_house_rent_hcm-v1-row-00001,5265,0
+source_row,kaggle_vietnam_house_rent,source_row,integer,row,True,"Kaggle data row in raw_ref, counted from 1 without the header",1,5265,0
+list_page,kaggle_vietnam_house_rent,,integer,page,True,Phongtro123 public listing page used in raw_ref,10,5265,5265
+raw_ref,kaggle_vietnam_house_rent,manifest.raw_path,path,,False,Original Kaggle CSV or Phongtro123 page checkpoint,data/raw/phongtro123/list_checkpoints/page_0010.json,5265,0
+price_raw,kaggle_vietnam_house_rent,price_vnd,number,VND,False,Unmodified value from the selected CSV,3500000,5265,0
+area_raw,kaggle_vietnam_house_rent,area_m2,number,m2,False,Unmodified value from the selected CSV,20.5,5265,0
+price_vnd,kaggle_vietnam_house_rent,price_vnd,integer,VND/month,False,Positive finite whole VND; period confidence is in price_period_status,3500000,5265,0
+area_m2,kaggle_vietnam_house_rent,area_m2,decimal,m2,False,Positive finite room area,20.5,5265,0
+price_period_status,kaggle_vietnam_house_rent,historical rent record,category,,False,"Kaggle assumed_monthly, Phongtro123 labeled_monthly",labeled_monthly,5265,0
+district_raw,kaggle_vietnam_house_rent,district_raw,text,,False,Original location label,quận 10,5265,0
+district,kaggle_vietnam_house_rent,district_raw,category,,False,Canonical district spelling; separate ambiguous and historical Thu Duc labels,Quận 10,5265,0
+ward,kaggle_vietnam_house_rent,raw_ref address via source_row,text,,True,Explicit ward or commune extracted from the historical address,Phường 1,5265,22
+posted_at_raw,kaggle_vietnam_house_rent,published_raw,text,,True,Date text as supplied; preserve relative labels if unresolved,Hôm nay,5265,0
+posted_at,kaggle_vietnam_house_rent,posted_at,date,YYYY-MM-DD,True,Publication date at local day precision; unresolved dates stay missing,2026-12-15,5265,103
+scraped_at,kaggle_vietnam_house_rent,,timestamp,ISO 8601,True,"Collection timestamp, distinct from publication date",2026-12-15T21:36:52+07:00,5265,5265
+room_scope,kaggle_vietnam_house_rent,Kaggle title prefilter,category,,False,Title-level candidate; consult the review table for exclusions and holds,title_candidate,5265,0
+furnished_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+air_conditioner_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+loft_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+private_bathroom_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+parking_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+balcony_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+kitchen_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+washer_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+fridge_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+free_hours_mention,kaggle_vietnam_house_rent,,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5265,5265
+source,phongtro123,manifest.source,text,,False,Source label from the selected manifest,phongtro123,5000,0
+batch_id,phongtro123,manifest.batch_id,text,,False,Batch label from the manifest,kaggle-hcm-v1,5000,0
+source_file,phongtro123,manifest.csv_path,path,,False,Selected CSV relative to the project root,data/interim/kaggle_hcm_room_candidates.csv,5000,0
+ingest_id,phongtro123,batch_id + input row,text,,False,One-based row number in the selected CSV scoped to its batch,kaggle-hcm-v1_1,5000,0
+source_id,phongtro123,source_id,text,,False,Internal archive ID for Kaggle and platform ID for Phongtro123,hcm-v1-row-00001,5000,0
+record_id,phongtro123,source + source_id,text,,False,Listing ID scoped to its source,kaggle_vietnam_house_rent_hcm-v1-row-00001,5000,0
+source_row,phongtro123,,integer,row,True,"Kaggle data row in raw_ref, counted from 1 without the header",1,5000,5000
+list_page,phongtro123,list_page,integer,page,True,Phongtro123 public listing page used in raw_ref,10,5000,0
+raw_ref,phongtro123,manifest.raw_path + list_page,path,,False,Original Kaggle CSV or Phongtro123 page checkpoint,data/raw/phongtro123/list_checkpoints/page_0010.json,5000,0
+price_raw,phongtro123,price_vnd_month,number,VND,False,Unmodified value from the selected CSV,3500000,5000,0
+area_raw,phongtro123,area_m2,number,m2,False,Unmodified value from the selected CSV,20.5,5000,0
+price_vnd,phongtro123,price_vnd_month,integer,VND/month,False,Positive finite whole VND; period confidence is in price_period_status,3500000,5000,0
+area_m2,phongtro123,area_m2,decimal,m2,False,Positive finite room area,20.5,5000,0
+price_period_status,phongtro123,price_vnd_month,category,,False,"Kaggle assumed_monthly, Phongtro123 labeled_monthly",labeled_monthly,5000,0
+district_raw,phongtro123,district_raw,text,,False,Original location label,quận 10,5000,0
+district,phongtro123,district_raw,category,,False,Canonical district spelling; separate ambiguous and historical Thu Duc labels,Quận 10,5000,0
+ward,phongtro123,,text,,True,Explicit ward or commune extracted from the historical address,Phường 1,5000,5000
+posted_at_raw,phongtro123,posted_at_source,text,,True,Date text as supplied; preserve relative labels if unresolved,Hôm nay,5000,0
+posted_at,phongtro123,posted_at_source,date,YYYY-MM-DD,True,Publication date at local day precision; unresolved dates stay missing,2026-12-15,5000,0
+scraped_at,phongtro123,collected_at,timestamp,ISO 8601,True,"Collection timestamp, distinct from publication date",2026-12-15T21:36:52+07:00,5000,0
+room_scope,phongtro123,room_scope,category,,False,Title-level candidate; consult the review table for exclusions and holds,title_candidate,5000,0
+furnished_mention,phongtro123,furnished_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,2948
+air_conditioner_mention,phongtro123,air_conditioner_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4173
+loft_mention,phongtro123,loft_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,3792
+private_bathroom_mention,phongtro123,private_bathroom_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4694
+parking_mention,phongtro123,parking_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4778
+balcony_mention,phongtro123,balcony_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4038
+kitchen_mention,phongtro123,kitchen_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4675
+washer_mention,phongtro123,washer_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4623
+fridge_mention,phongtro123,fridge_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4737
+free_hours_mention,phongtro123,free_hours_mention,category,,True,"Presence of a mention, including possible negation; blank is unknown",mentioned,5000,4581

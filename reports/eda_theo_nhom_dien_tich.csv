@@ -1,0 +1,9 @@
+﻿source,area_group_m2,n,median_price_per_m2
+kaggle_vietnam_house_rent,"[8, 15)",496,166666.66666666666
+kaggle_vietnam_house_rent,"[15, 25)",1952,145000.0
+kaggle_vietnam_house_rent,"[25, 40)",1515,128000.0
+kaggle_vietnam_house_rent,"[40, 80]",157,91666.66666666667
+phongtro123,"[8, 15)",201,183333.33333333334
+phongtro123,"[15, 25)",1313,168750.0
+phongtro123,"[25, 40)",2175,152000.0
+phongtro123,"[40, 80]",289,125000.0

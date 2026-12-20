@@ -1,0 +1,16 @@
+model,price_band,n,mape_pct
+district_median,Toàn tập test,2021,32.393461407465935
+district_median,"Dưới 2,5 triệu",407,77.15585379467738
+district_median,"2,5 đến dưới 3,5 triệu",588,24.339020613717206
+district_median,"3,5 đến dưới 4,5 triệu",508,16.405562468039633
+district_median,"Từ 4,5 triệu",518,22.045141226689434
+ridge,Toàn tập test,2021,25.2034827538943
+ridge,"Dưới 2,5 triệu",407,56.66172402649746
+ridge,"2,5 đến dưới 3,5 triệu",588,19.932438677186653
+ridge,"3,5 đến dưới 4,5 triệu",508,14.432619347196814
+ridge,"Từ 4,5 triệu",518,17.032572193579508
+random_forest,Toàn tập test,2021,23.918947334918244
+random_forest,"Dưới 2,5 triệu",407,54.651985621109944
+random_forest,"2,5 đến dưới 3,5 triệu",588,18.269365836637224
+random_forest,"3,5 đến dưới 4,5 triệu",508,14.357906940880456
+random_forest,"Từ 4,5 triệu",518,15.561062892216343

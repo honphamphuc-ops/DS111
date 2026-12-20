@@ -1,0 +1,5 @@
+﻿source,variable_x,variable_y,method,coefficient,n,n_groups
+kaggle_vietnam_house_rent,area_m2,price_vnd,spearman,0.5286141293743538,4120,3796
+kaggle_vietnam_house_rent,area_m2,price_per_m2,spearman,-0.2926203300159255,4120,3796
+phongtro123,area_m2,price_vnd,spearman,0.6152221958379731,3978,3978
+phongtro123,area_m2,price_per_m2,spearman,-0.31900995901179546,3978,3978

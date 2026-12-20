@@ -1,0 +1,91 @@
+﻿model,group_type,group_value,n,n_groups,mae_vnd,mean_residual_vnd,low_n
+district_median,source,kaggle_vietnam_house_rent,1020,943,959959.8039215687,-333955.8823529412,False
+district_median,source,phongtro123,1001,1001,874486.013986014,281351.14885114884,False
+random_forest,source,kaggle_vietnam_house_rent,1020,943,747288.8305635983,-230964.19062625582,False
+random_forest,source,phongtro123,1001,1001,613926.299256094,207872.80816337414,False
+ridge,source,kaggle_vietnam_house_rent,1020,943,778032.9438531181,-272614.75139631843,False
+ridge,source,phongtro123,1001,1001,669467.8696952524,252451.8347915168,False
+district_median,district,Huyện Bình Chánh,34,34,1098823.5294117648,870882.3529411765,False
+district_median,district,Huyện Củ Chi,6,6,2516666.6666666665,2416666.6666666665,True
+district_median,district,Huyện Hóc Môn,28,28,567857.1428571428,346428.5714285714,True
+district_median,district,Huyện Nhà Bè,22,21,722727.2727272727,459090.9090909091,True
+district_median,district,Quận 1,64,63,1124843.75,-6406.25,False
+district_median,district,Quận 10,96,91,1121250.0,12083.333333333334,False
+district_median,district,Quận 11,65,60,798461.5384615385,-260000.0,False
+district_median,district,Quận 12,108,108,694537.0370370371,-25833.333333333332,False
+district_median,district,Quận 2,56,56,808214.2857142857,247500.0,False
+district_median,district,Quận 3,98,94,1059637.7551020407,-93423.4693877551,False
+district_median,district,Quận 4,53,50,945283.0188679246,311320.75471698114,False
+district_median,district,Quận 5,54,51,1027777.7777777778,272222.22222222225,False
+district_median,district,Quận 6,45,42,676000.0,-131555.55555555556,False
+district_median,district,Quận 7,94,91,745744.6808510638,-56382.97872340425,False
+district_median,district,Quận 8,77,67,1096103.8961038962,379220.7792207792,False
+district_median,district,Quận 9,92,83,711250.0,81989.13043478261,False
+district_median,district,Quận Bình Thạnh,274,266,1109452.5547445256,-346021.897810219,False
+district_median,district,Quận Bình Tân,87,87,672413.7931034482,136781.6091954023,False
+district_median,district,Quận Gò Vấp,175,170,667828.5714285715,-160971.42857142858,False
+district_median,district,Quận Phú Nhuận,128,117,1315625.0,-656250.0,False
+district_median,district,Quận Thủ Đức,39,37,697435.8974358974,5128.205128205128,False
+district_median,district,Quận Tân Bình,171,168,970116.9590643275,285906.43274853803,False
+district_median,district,Quận Tân Phú,117,116,739316.2393162394,-204273.50427350428,False
+district_median,district,Thủ Đức (nhãn Phongtro123),38,38,823947.3684210526,118157.8947368421,False
+random_forest,district,Huyện Bình Chánh,34,34,830497.1205068418,291062.51542430423,False
+random_forest,district,Huyện Củ Chi,6,6,2401776.425047582,617988.5139172295,True
+random_forest,district,Huyện Hóc Môn,28,28,571659.9449831556,-224414.09077616135,True
+random_forest,district,Huyện Nhà Bè,22,21,561344.4207717321,-121580.80942185291,True
+random_forest,district,Quận 1,64,63,769135.06249199,52706.19810286848,False
+random_forest,district,Quận 10,96,91,762023.8667071412,-10876.321407738375,False
+random_forest,district,Quận 11,65,60,711086.9900508283,-252662.1985395539,False
+random_forest,district,Quận 12,108,108,506023.46419786,-114643.73648477405,False
+random_forest,district,Quận 2,56,56,753614.8137515525,319190.88003097393,False
+random_forest,district,Quận 3,98,94,732036.9104699538,-206647.4722602638,False
+random_forest,district,Quận 4,53,50,723696.3778475961,216566.86623227008,False
+random_forest,district,Quận 5,54,51,833817.4659453151,47407.053610945404,False
+random_forest,district,Quận 6,45,42,575460.77068373,-167189.61839678386,False
+random_forest,district,Quận 7,94,91,716698.6560603839,-61474.15589300781,False
+random_forest,district,Quận 8,77,67,851793.6989110726,153838.00087876152,False
+random_forest,district,Quận 9,92,83,629077.7718224078,23022.68638176545,False
+random_forest,district,Quận Bình Thạnh,274,266,679557.8028991421,43726.432961691666,False
+random_forest,district,Quận Bình Tân,87,87,544056.3421966293,-10370.00190761964,False
+random_forest,district,Quận Gò Vấp,175,170,542052.9629082613,-12739.120190969656,False
+random_forest,district,Quận Phú Nhuận,128,117,697440.8229885326,-245140.1922497374,False
+random_forest,district,Quận Thủ Đức,39,37,646648.1538124018,-236978.89020340345,False
+random_forest,district,Quận Tân Bình,171,168,776948.6518343763,109945.09676564812,False
+random_forest,district,Quận Tân Phú,117,116,584652.6648567643,-51806.2788222793,False
+random_forest,district,Thủ Đức (nhãn Phongtro123),38,38,640079.5697691347,27252.245430683422,False
+ridge,district,Huyện Bình Chánh,34,34,851242.0248151701,390693.89814865176,False
+ridge,district,Huyện Củ Chi,6,6,2496380.5853546406,2209450.0435357136,True
+ridge,district,Huyện Hóc Môn,28,28,474246.29723120655,-35427.95828602776,True
+ridge,district,Huyện Nhà Bè,22,21,564012.4402804144,58792.932005352224,True
+ridge,district,Quận 1,64,63,889327.9320280382,32913.55173674738,False
+ridge,district,Quận 10,96,91,827752.7638693162,-63104.07035005439,False
+ridge,district,Quận 11,65,60,718691.6122470819,-224631.79034970683,False
+ridge,district,Quận 12,108,108,500123.8806826585,-89721.96812453185,False
+ridge,district,Quận 2,56,56,868630.1165663598,205005.48992195472,False
+ridge,district,Quận 3,98,94,853411.7174293989,-226048.51221884202,False
+ridge,district,Quận 4,53,50,748470.9247405202,177973.7452835437,False
+ridge,district,Quận 5,54,51,920804.2908593302,-104125.46236010117,False
+ridge,district,Quận 6,45,42,583900.7553745732,37028.19725168759,False
+ridge,district,Quận 7,94,91,694590.1080147283,-140058.9145068227,False
+ridge,district,Quận 8,77,67,872284.7105580984,203122.93264094432,False
+ridge,district,Quận 9,92,83,649656.2623921832,116690.10149502398,False
+ridge,district,Quận Bình Thạnh,274,266,778107.566659521,47942.67411760846,False
+ridge,district,Quận Bình Tân,87,87,547808.965371006,15596.02020792544,False
+ridge,district,Quận Gò Vấp,175,170,550843.153925523,-29213.870209017918,False
+ridge,district,Quận Phú Nhuận,128,117,841338.3774338604,-351263.9453950641,False
+ridge,district,Quận Thủ Đức,39,37,654657.0567146817,-145074.72980846654,False
+ridge,district,Quận Tân Bình,171,168,755667.5386936199,89251.42554434369,False
+ridge,district,Quận Tân Phú,117,116,621843.9050757161,-82036.21588727848,False
+ridge,district,Thủ Đức (nhãn Phongtro123),38,38,641739.8359219654,94715.76458068832,False
+district_median,price_band,"Dưới 2,5 triệu",407,391,1230353.8083538082,-1190181.8181818181,False
+district_median,price_band,"2,5 đến dưới 3,5 triệu",588,568,688090.1360544218,-486168.36734693876,False
+district_median,price_band,"3,5 đến dưới 4,5 triệu",508,495,624579.7244094488,208634.84251968504,False
+district_median,price_band,"Từ 4,5 triệu",518,510,1219849.4208494208,1168498.0694980696,False
+random_forest,price_band,"Dưới 2,5 triệu",407,391,860047.0713654357,-812738.8432527862,False
+random_forest,price_band,"2,5 đến dưới 3,5 triệu",588,568,517677.46578579635,-288083.8427993536,False
+random_forest,price_band,"3,5 đến dưới 4,5 triệu",508,495,547851.2560159456,157105.31174708638,False
+random_forest,price_band,"Từ 4,5 triệu",518,510,857206.3450701535,758428.0249713139,False
+ridge,price_band,"Dưới 2,5 triệu",407,391,894305.7804282221,-856416.1755124361,False
+ridge,price_band,"2,5 đến dưới 3,5 triệu",588,568,564329.7185963514,-330436.9667114216,False
+ridge,price_band,"3,5 đến dưới 4,5 triệu",508,495,549139.946267197,122166.4895395471,False
+ridge,price_band,"Từ 4,5 triệu",518,510,943937.2981128396,879218.114625195,False

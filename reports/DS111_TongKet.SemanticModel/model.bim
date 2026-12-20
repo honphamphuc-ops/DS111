@@ -1,0 +1,608 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"pDataFolder\", \"FactTrain\", \"FactTest\", \"DimSource\", \"DimDistrict\", \"DimModel\", \"DimPriceBand\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "vi-VN",
+    "cultures": [
+      {
+        "name": "vi-VN",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "dimdistrict.district": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "DimDistrict",
+                    "ConceptualProperty": "district"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Khu vực": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dimmodel.model_label": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "DimModel",
+                    "ConceptualProperty": "model_label"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Phương pháp": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dimpriceband.price_band": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "DimPriceBand",
+                    "ConceptualProperty": "price_band"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Nhóm giá": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "dimsource.source_label": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "DimSource",
+                    "ConceptualProperty": "source_label"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Nguồn": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "pDataFolder",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ],
+        "expression": "\"D:\\DS111\\data\\processed\\powerbi\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "kind": "m",
+        "lineageTag": "6fedc1bb-7819-46ab-b739-fa51eb747131"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "FactTrain_DimSource",
+        "fromColumn": "source",
+        "fromTable": "FactTrain",
+        "toColumn": "source",
+        "toTable": "DimSource"
+      },
+      {
+        "name": "FactTest_DimSource",
+        "fromColumn": "source",
+        "fromTable": "FactTest",
+        "toColumn": "source",
+        "toTable": "DimSource"
+      },
+      {
+        "name": "FactTrain_DimDistrict",
+        "fromColumn": "district",
+        "fromTable": "FactTrain",
+        "toColumn": "district",
+        "toTable": "DimDistrict"
+      },
+      {
+        "name": "FactTest_DimDistrict",
+        "fromColumn": "district",
+        "fromTable": "FactTest",
+        "toColumn": "district",
+        "toTable": "DimDistrict"
+      },
+      {
+        "name": "FactTest_DimModel",
+        "fromColumn": "model",
+        "fromTable": "FactTest",
+        "toColumn": "model",
+        "toTable": "DimModel"
+      },
+      {
+        "name": "FactTest_DimPriceBand",
+        "fromColumn": "price_band",
+        "fromTable": "FactTest",
+        "toColumn": "price_band",
+        "toTable": "DimPriceBand"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "FactTrain",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "listing_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "b045320c-6810-4cee-be31-e5f91be1fa9c",
+            "sourceColumn": "listing_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "58165bbf-353c-4abe-9964-d7c684245fef",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "district",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "96dc6ac0-e706-4b62-957a-bcf4e5622b1d",
+            "sourceColumn": "district",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "area_m2",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "3db2ba89-1024-4399-897e-1acf415ee236",
+            "sourceColumn": "area_m2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "price_vnd",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "0a3dcd92-26e7-409b-806a-0b5dedd9f6ed",
+            "sourceColumn": "price_vnd",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "4b32229d-319d-4b59-afd3-fd80808dc3d2",
+        "measures": [
+          {
+            "name": "Số tin train",
+            "expression": "COUNTROWS(FactTrain)",
+            "formatString": "#,0",
+            "lineageTag": "e286b918-0ebf-4e77-8869-a67d78e01bc2"
+          },
+          {
+            "name": "Diện tích trung vị (m²)",
+            "expression": "MEDIAN(FactTrain[area_m2])",
+            "formatString": "#,0.0",
+            "lineageTag": "12d2c23b-14c5-4aba-854c-77a37abec320"
+          },
+          {
+            "name": "Giá trung vị (đ/tháng)",
+            "expression": "MEDIAN(FactTrain[price_vnd])",
+            "formatString": "#,0",
+            "lineageTag": "b19f4552-b1db-4254-8fdd-c40ce3cb417a"
+          },
+          {
+            "name": "Giá/m² trung vị (đ/m²/tháng)",
+            "expression": "MEDIANX(FactTrain, DIVIDE(FactTrain[price_vnd], FactTrain[area_m2]))",
+            "formatString": "#,0",
+            "lineageTag": "2fe6e67d-6b8d-4163-819a-3b0f951bfcc1"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactTrain",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(pDataFolder & \"\\train_eda.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"listing_key\", type text}, {\"source\", type text}, {\"district\", type text}, {\"area_m2\", type number}, {\"price_vnd\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactTest",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "listing_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "f22ec51c-9b35-4ec9-8648-911ac1d2f4cb",
+            "sourceColumn": "listing_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "group_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "a3e33f28-aa84-46ad-9fd5-9d5f79ef7384",
+            "sourceColumn": "group_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "c0b955c7-16eb-40c3-97ff-744c1a0c00ce",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "3820f2a9-5c59-45cd-ad60-06b5be94e1a9",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "district",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "eb3d95c8-8efb-4d41-ab56-14add08a44a4",
+            "sourceColumn": "district",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "price_band",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "b66f7bdb-8ace-4929-9762-c0f6b340d442",
+            "sourceColumn": "price_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "price_band_rank",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "c6893555-02bb-4978-af6d-23eb36f885ec",
+            "sourceColumn": "price_band_rank",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual_vnd",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "82e79fe4-1159-4ea5-b6b4-4edd05a01850",
+            "sourceColumn": "actual_vnd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "predicted_vnd",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "a3bb4df9-654a-4c2c-8d32-40e5b499b241",
+            "sourceColumn": "predicted_vnd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "residual_vnd",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "c5f3aaa8-e042-4f26-956d-cb120d6e64a4",
+            "sourceColumn": "residual_vnd",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "64eb25cc-e2e9-41b4-85a2-a1c398013039",
+        "measures": [
+          {
+            "name": "Số tin test",
+            "expression": "DISTINCTCOUNT(FactTest[listing_key])",
+            "formatString": "#,0",
+            "lineageTag": "7beb5b53-02cc-4900-8753-70cd98550832"
+          },
+          {
+            "name": "Số nhóm test",
+            "expression": "DISTINCTCOUNT(FactTest[group_key])",
+            "formatString": "#,0",
+            "lineageTag": "45110206-e600-4ec6-b94a-81b3c4e6409d"
+          },
+          {
+            "name": "MAE (đ/tháng)",
+            "expression": "IF(HASONEVALUE(DimModel[model]), AVERAGEX(FactTest, ABS(FactTest[residual_vnd])))",
+            "formatString": "#,0",
+            "lineageTag": "ec21400e-de49-4865-96e2-f1b2546500f9"
+          },
+          {
+            "name": "RMSE (đ/tháng)",
+            "expression": "IF(HASONEVALUE(DimModel[model]), SQRT(AVERAGEX(FactTest, FactTest[residual_vnd]^2)))",
+            "formatString": "#,0",
+            "lineageTag": "86bcc794-52ee-4652-b8d4-b97610f86adf"
+          },
+          {
+            "name": "R²",
+            "expression": [
+              "IF(HASONEVALUE(DimModel[model]) && COUNTROWS(FactTest) > 1,",
+              "    VAR MeanPrice = AVERAGE(FactTest[actual_vnd])",
+              "    VAR SST = SUMX(FactTest, (FactTest[actual_vnd] - MeanPrice)^2)",
+              "    VAR SSE = SUMX(FactTest, FactTest[residual_vnd]^2)",
+              "    RETURN IF(SST > 0, 1 - DIVIDE(SSE, SST))",
+              ")"
+            ],
+            "formatString": "0.000",
+            "lineageTag": "6cf76cf1-4998-462d-9a02-009b1b15ff08"
+          },
+          {
+            "name": "Phần dư TB (đ/tháng)",
+            "expression": "IF(HASONEVALUE(DimModel[model]), AVERAGE(FactTest[residual_vnd]))",
+            "formatString": "#,0",
+            "lineageTag": "a6267aaf-f092-43b2-a230-d1209751d2ab"
+          },
+          {
+            "name": "Giảm MAE so với mốc",
+            "expression": [
+              "VAR CurrentMAE = [MAE (đ/tháng)]",
+              "VAR BaselineMAE = CALCULATE([MAE (đ/tháng)], FILTER(ALL(DimModel), DimModel[model] = \"district_median\"))",
+              "RETURN IF(NOT ISBLANK(CurrentMAE), DIVIDE(BaselineMAE - CurrentMAE, BaselineMAE))"
+            ],
+            "formatString": "0.0%",
+            "lineageTag": "122fc0b0-08bb-4021-a2f0-95f9c79a8a66"
+          },
+          {
+            "name": "Cỡ mẫu",
+            "expression": "IF([Số tin test] > 0 && [Số tin test] < 30, \"Dưới 30 tin\")",
+            "lineageTag": "f2a5d8cd-468b-4b5c-9903-a88533b3bc29"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactTest",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(pDataFolder & \"\\test_predictions.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"listing_key\", type text}, {\"group_key\", type text}, {\"model\", type text}, {\"source\", type text}, {\"district\", type text}, {\"price_band\", type text}, {\"price_band_rank\", Int64.Type}, {\"actual_vnd\", Int64.Type}, {\"predicted_vnd\", type number}, {\"residual_vnd\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimSource",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "source",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "278fd470-ad50-4ece-809d-562f04e69641",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_label",
+            "dataType": "string",
+            "lineageTag": "536b0f2d-01ab-4098-a69f-db21ca03cf1c",
+            "sourceColumn": "source_label",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "dc138ede-7979-4753-8a96-3534f94c0fd7",
+        "partitions": [
+          {
+            "name": "DimSource",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Sources = Table.Distinct(Table.Combine({Table.SelectColumns(FactTrain, {\"source\"}), Table.SelectColumns(FactTest, {\"source\"})})),",
+                "    Named = Table.AddColumn(Sources, \"source_label\", each if [source] = \"kaggle_vietnam_house_rent\" then \"Kaggle\" else \"Phongtro123\", type text)",
+                "in",
+                "    Named"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDistrict",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "district",
+            "dataType": "string",
+            "lineageTag": "f093b894-2994-4a67-a088-353c988ca2ff",
+            "sourceColumn": "district",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "e149042f-c246-4c85-b18a-8b9791ab92a1",
+        "partitions": [
+          {
+            "name": "DimDistrict",
+            "mode": "import",
+            "source": {
+              "expression": "Table.Distinct(Table.Combine({Table.SelectColumns(FactTrain, {\"district\"}), Table.SelectColumns(FactTest, {\"district\"})}))",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimModel",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "model",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "5830a599-c628-4779-9748-8f4933f080c8",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_label",
+            "dataType": "string",
+            "lineageTag": "df841799-e8a9-4c77-80ae-680129eb5fa6",
+            "sortByColumn": "model_rank",
+            "sourceColumn": "model_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_rank",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "9f04d46a-ebb6-4195-90d6-58c932b945ff",
+            "sourceColumn": "model_rank",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "dfe88110-437d-409f-8615-8c50b5fba044",
+        "partitions": [
+          {
+            "name": "DimModel",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "#table(type table [model=text, model_label=text, model_rank=Int64.Type], {",
+                "    {\"district_median\", \"Trung vị khu vực\", 1}, {\"ridge\", \"Ridge\", 2}, {\"random_forest\", \"Random Forest\", 3}",
+                "})"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimPriceBand",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "price_band",
+            "dataType": "string",
+            "lineageTag": "36f25f59-2e49-42d3-a65d-6c8cfb3a548e",
+            "sortByColumn": "price_band_rank",
+            "sourceColumn": "price_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "price_band_rank",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "f7793a40-b250-4b9a-9122-68a799c19890",
+            "sourceColumn": "price_band_rank",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9b79066f-8653-48a9-b4b7-ae2efc35dca6",
+        "partitions": [
+          {
+            "name": "DimPriceBand",
+            "mode": "import",
+            "source": {
+              "expression": "Table.Distinct(Table.SelectColumns(FactTest, {\"price_band\", \"price_band_rank\"}))",
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

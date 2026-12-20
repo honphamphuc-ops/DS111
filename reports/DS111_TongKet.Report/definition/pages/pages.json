@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "gia_theo_khu_vuc",
+    "so_sanh_mo_hinh",
+    "sai_so_theo_nhom"
+  ],
+  "activePageName": "sai_so_theo_nhom"
+}

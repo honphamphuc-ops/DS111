@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "so_sanh_mo_hinh_04",
+  "position": {
+    "x": 780,
+    "y": 124,
+    "z": 4,
+    "width": 540,
+    "height": 99,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Số tin test"
+                }
+              },
+              "queryRef": "FactTest.Số tin test",
+              "nativeQueryRef": "Số tin test"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Số nhóm test"
+                }
+              },
+              "queryRef": "FactTest.Số nhóm test",
+              "nativeQueryRef": "Số nhóm test"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

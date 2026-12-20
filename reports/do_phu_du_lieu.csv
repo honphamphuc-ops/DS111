@@ -1,0 +1,33 @@
+﻿source,batch_id,area_filter,planned,rows_raw,rows_merged,missing_id,missing_price,missing_area,missing_location,status,note
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Bình Thạnh,historical_observed,791,416,791,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Gò Vấp,historical_observed,637,345,637,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Phú Nhuận,historical_observed,606,291,606,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Tân Bình,historical_observed,600,325,600,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 3,historical_observed,558,249,558,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 10,historical_observed,541,278,541,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 5,historical_observed,514,281,514,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 4,historical_observed,491,271,491,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 11,historical_observed,448,256,448,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 8,historical_observed,441,278,441,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 12,historical_observed,439,283,439,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Tân Phú,historical_observed,438,224,438,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 9,historical_observed,431,261,431,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Thủ Đức,historical_observed,401,253,401,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 7,historical_observed,398,164,398,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 1,historical_observed,398,185,398,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Bình Tân,historical_observed,387,251,387,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 6,historical_observed,317,199,317,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 2,historical_observed,303,149,303,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Huyện Bình Chánh,historical_observed,150,90,150,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,UNRESOLVED,historical_observed,148,0,148,0,0,0,unresolved_raw,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Huyện Nhà Bè,historical_observed,140,95,140,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Huyện Hóc Môn,historical_observed,123,93,123,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Huyện Củ Chi,historical_observed,24,23,24,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,quận 05,historical_observed,2,0,2,0,0,0,no_candidates,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận 05,historical_observed,1,0,1,0,0,0,no_candidates,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,quận 8,historical_observed,1,0,1,0,0,0,no_candidates,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Quận Gò Vấp,historical_observed,1,1,1,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,quận gò vấp,historical_observed,1,1,1,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,quận 10,historical_observed,1,1,1,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,Huyện Củ aChi,historical_observed,1,1,1,0,0,0,included,No original listing ID; rows_merged counts selected candidates
+kaggle_vietnam_house_rent,kaggle-hcm-v1,huyện Hóc Mônuyện Hóc Môn,historical_observed,1,1,1,0,0,0,included,No original listing ID; rows_merged counts selected candidates

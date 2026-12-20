@@ -1,0 +1,12 @@
+﻿model,params,n_folds,n_validation_total,mean_mae_vnd,sd_mae_vnd,mean_rmse_vnd,mean_r2,mae_gain_vs_baseline_vnd
+random_forest,"{""max_depth"": 16, ""max_features"": 1.0, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1, ""random_state"": 42}",5,8098,681212.5221871341,14182.15240371489,919716.0366184954,0.550543260943045,224482.6383572881
+random_forest,"{""max_depth"": null, ""max_features"": 1.0, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1, ""random_state"": 42}",5,8098,681382.2473051467,15143.546039380937,920569.6911234392,0.5497192738329935,224312.91323927557
+random_forest,"{""max_depth"": 16, ""max_features"": 1.0, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""n_jobs"": 1, ""random_state"": 42}",5,8098,681395.6749273373,12595.91416025815,919713.3201297272,0.5505091328660784,224299.4856170849
+random_forest,"{""max_depth"": null, ""max_features"": 1.0, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""n_jobs"": 1, ""random_state"": 42}",5,8098,685027.1058761853,13929.494495530242,924947.1270884214,0.5454943606718647,220668.05466823687
+ridge,"{""alpha"": 0.1, ""fit_intercept"": true, ""solver"": ""lsqr""}",5,8098,705928.7571042071,16698.167545753986,951381.1318550237,0.5191360447923545,199766.40344021516
+ridge,"{""alpha"": 1.0, ""fit_intercept"": true, ""solver"": ""lsqr""}",5,8098,705977.4324768905,16724.028267173202,951383.0615165674,0.5191375487786496,199717.72806753172
+ridge,"{""alpha"": 10.0, ""fit_intercept"": true, ""solver"": ""lsqr""}",5,8098,707425.0688638263,16867.20385392601,952320.3430497106,0.5182127064191575,198270.09168059588
+random_forest,"{""max_depth"": 8, ""max_features"": 1.0, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1, ""random_state"": 42}",5,8098,710213.7364120104,15366.811829232292,951154.0218178692,0.5192325105890289,195481.42413241183
+random_forest,"{""max_depth"": 8, ""max_features"": 1.0, ""min_samples_leaf"": 2, ""n_estimators"": 200, ""n_jobs"": 1, ""random_state"": 42}",5,8098,711976.3685325438,14623.43887136602,953036.7383124462,0.5172809169834774,193718.79201187845
+ridge,"{""alpha"": 100.0, ""fit_intercept"": true, ""solver"": ""lsqr""}",5,8098,726176.8989336861,16430.48708141071,970348.7298691956,0.499854800333423,179518.26161073614
+district_median,"{""fallback"": ""train_fold_median""}",5,8098,905695.1605444222,13824.320682899897,1175495.6320831503,0.26570952784855945,0.0

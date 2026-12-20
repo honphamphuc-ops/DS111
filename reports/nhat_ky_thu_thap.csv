@@ -1,0 +1,6 @@
+﻿source,batch_id,started_at,finished_at,collector_timezone,area_filter,price_filter,pages,rows,status,note
+kaggle_vietnam_house_rent,kaggle-hcm-v1,2026-12-13,2026-12-13,Asia/Bangkok,hcm.csv,,,9733,download_verified,"Kaggle v1 archive; archive download date, collection time unknown"
+kaggle_vietnam_house_rent,kaggle-hcm-v1,2026-12-15,2026-12-15,Asia/Bangkok,hcm.csv,finite_positive_price_and_area,,5265,selected,Existing candidates frozen; validated against every referenced raw row
+phongtro123,phongtro123-pilot-20261215,2026-12-15,2026-12-15,Asia/Bangkok,HCM listing HTML page 1,,1,20,pilot_only,"HTTP 200; price and area extracted, category not verified"
+phongtro123,phongtro123-pilot-20261215,2026-12-15,2026-12-15,Asia/Bangkok,HCM listing HTML page 2,,1,20,pilot_only,"HTTP 200; price and area extracted, category not verified"
+phongtro123,phongtro123-list-20261215,2026-12-15T21:36:52+07:00,2026-12-15T21:52:42+07:00,Asia/Bangkok,HCM public HTML listing pages 1-473,,473,9460,selected,9460 listing cards before screening. Exported 5000 unique candidate IDs.

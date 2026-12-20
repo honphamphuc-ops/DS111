@@ -1,0 +1,131 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "sai_so_theo_nhom_08",
+  "position": {
+    "x": 668,
+    "y": 227,
+    "z": 8,
+    "width": 652,
+    "height": 228,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPriceBand"
+                    }
+                  },
+                  "Property": "price_band"
+                }
+              },
+              "queryRef": "DimPriceBand.price_band",
+              "nativeQueryRef": "price_band",
+              "displayName": "Nhóm giá"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Số tin test"
+                }
+              },
+              "queryRef": "FactTest.Số tin test",
+              "nativeQueryRef": "Số tin test"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Số nhóm test"
+                }
+              },
+              "queryRef": "FactTest.Số nhóm test",
+              "nativeQueryRef": "Số nhóm test"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "MAE (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTest.MAE (đ/tháng)",
+              "nativeQueryRef": "MAE (đ/tháng)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Phần dư TB (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTest.Phần dư TB (đ/tháng)",
+              "nativeQueryRef": "Phần dư TB (đ/tháng)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Cỡ mẫu"
+                }
+              },
+              "queryRef": "FactTest.Cỡ mẫu",
+              "nativeQueryRef": "Cỡ mẫu"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sai số theo nhóm giá rao'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

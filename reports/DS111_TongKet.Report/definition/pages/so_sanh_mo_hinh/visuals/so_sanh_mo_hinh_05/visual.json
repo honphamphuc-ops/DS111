@@ -1,0 +1,159 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "so_sanh_mo_hinh_05",
+  "position": {
+    "x": 40,
+    "y": 236,
+    "z": 5,
+    "width": 1280,
+    "height": 185,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimModel"
+                    }
+                  },
+                  "Property": "model_label"
+                }
+              },
+              "queryRef": "DimModel.model_label",
+              "nativeQueryRef": "model_label",
+              "displayName": "Phương pháp"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Số tin test"
+                }
+              },
+              "queryRef": "FactTest.Số tin test",
+              "nativeQueryRef": "Số tin test"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Số nhóm test"
+                }
+              },
+              "queryRef": "FactTest.Số nhóm test",
+              "nativeQueryRef": "Số nhóm test"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "MAE (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTest.MAE (đ/tháng)",
+              "nativeQueryRef": "MAE (đ/tháng)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "RMSE (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTest.RMSE (đ/tháng)",
+              "nativeQueryRef": "RMSE (đ/tháng)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "R²"
+                }
+              },
+              "queryRef": "FactTest.R²",
+              "nativeQueryRef": "R²"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Phần dư TB (đ/tháng)"
+                }
+              },
+              "queryRef": "FactTest.Phần dư TB (đ/tháng)",
+              "nativeQueryRef": "Phần dư TB (đ/tháng)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTest"
+                    }
+                  },
+                  "Property": "Giảm MAE so với mốc"
+                }
+              },
+              "queryRef": "FactTest.Giảm MAE so với mốc",
+              "nativeQueryRef": "Giảm MAE so với mốc"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Điểm test theo mô hình'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

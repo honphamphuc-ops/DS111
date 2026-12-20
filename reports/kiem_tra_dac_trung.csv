@@ -1,0 +1,36 @@
+﻿check,source,feature,case_type,n_checked,result,note
+mention coverage,kaggle_vietnam_house_rent,furnished_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,air_conditioner_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,loft_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,private_bathroom_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,parking_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,balcony_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,kitchen_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,washer_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,fridge_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,kaggle_vietnam_house_rent,free_hours_mention,train_summary,4120,mentioned=0; unknown=4120; unexpected=0,Kaggle không có dữ liệu mention chuẩn hóa; không mã hóa ô trống thành không có.
+mention coverage,phongtro123,furnished_mention,train_summary,3978,mentioned=1625; unknown=2353; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,air_conditioner_mention,train_summary,3978,mentioned=667; unknown=3311; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,loft_mention,train_summary,3978,mentioned=964; unknown=3014; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,private_bathroom_mention,train_summary,3978,mentioned=249; unknown=3729; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,parking_mention,train_summary,3978,mentioned=176; unknown=3802; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,balcony_mention,train_summary,3978,mentioned=767; unknown=3211; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,kitchen_mention,train_summary,3978,mentioned=274; unknown=3704; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,washer_mention,train_summary,3978,mentioned=299; unknown=3679; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,fridge_mention,train_summary,3978,mentioned=216; unknown=3762; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+mention coverage,phongtro123,free_hours_mention,train_summary,3978,mentioned=331; unknown=3647; unexpected=0,Ô trống là chưa rõ; không có nhãn xác nhận không có.
+sampled train state,phongtro123,furnished_mention,train_mentioned_sample,1,mentioned,"record_id=phongtro123_303114; checkpoint stores the extracted indicator, not its text context."
+sampled train state,phongtro123,furnished_mention,train_unknown_sample,1,unknown,"record_id=phongtro123_302671; checkpoint stores the extracted indicator, not its text context."
+Kaggle title review,kaggle_vietnam_house_rent,air_conditioner_mention,raw_title_keyword_scan,4120,182 titles contain the literal keyword; standardized _mention remains unknown.,Titles were matched by source_row; example source_row=16. This scan is not a verified amenity label.
+Kaggle title review,kaggle_vietnam_house_rent,loft_mention,suspected_negation,3,"Raw titles contain the phrase ""khong gac""; do not infer a general confirmed-absent label.","source_row=5,9003,9459; title may mention multiple room variants."
+Negation context availability,phongtro123,all _mention fields,source_text_availability,473,0/473 checkpoints contain title/description/snippet/body fields.,"Indicators can be counted, but listing text needed to verify negation is not retained in these checkpoints."
+Controlled interpretation example,example only,air_conditioner_mention,rule_test,1,Có máy lạnh -> mentioned,Exact test examples only; not a general Vietnamese negation parser and not applied to train labels.
+Controlled interpretation example,example only,air_conditioner_mention,rule_test,1,Không có máy lạnh -> confirmed_absent,Exact test examples only; not a general Vietnamese negation parser and not applied to train labels.
+Controlled interpretation example,example only,air_conditioner_mention,rule_test,1,empty string -> unknown,Exact test examples only; not a general Vietnamese negation parser and not applied to train labels.
+Feature table,both,record_id + primary features,day3_train_output,8098,"PASS: 8,098 unique train IDs; columns are record_id, area_m2, district.",Train IDs match split.csv order; label/source/group/cluster fields are excluded.
+Prediction schema without metadata,synthetic,area_m2; district,day3_schema_test,1,PASS: builds features without price_vnd or record/group/source identifiers.,record_id is optional at prediction time and is retained only as a join key when provided.
+Invalid area validation,synthetic,area_m2,day3_input_validation,5,"PASS: nonnumeric, zero, negative, infinite, and missing values rejected.",The required numeric feature must be finite and strictly positive.
+Required feature schema,synthetic,area_m2,day3_input_validation,1,PASS: input missing the area_m2 column rejected.,district may be missing; the area_m2 feature column is required.
+Date experiment transform,both,posted_year; posted_month,day4_transform_test,3,PASS: valid date maps to year/month; missing or invalid dates stay missing.,Optional experiment only; derived features are not included in the primary train table.
+Missing and new district,synthetic,district,day4_pipeline_test,3,PASS: missing district maps to __UNKNOWN__; unseen district transforms without error.,The synthetic fit includes a missing category so the unknown bucket is represented.
+Pipeline prediction and order,synthetic,primary feature pipeline,day4_pipeline_test,3,PASS: finite predictions returned in input row order.,Pipeline fitted on synthetic rows only; no model metric or real-target fit is reported.

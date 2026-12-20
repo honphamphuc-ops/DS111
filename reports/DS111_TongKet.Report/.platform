@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "DS111_TongKet"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8afea62e-b1e2-4f9f-be48-7a0978e1ea52"
+  }
+}
