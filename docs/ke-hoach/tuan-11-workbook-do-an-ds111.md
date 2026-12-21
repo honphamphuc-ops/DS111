@@ -4,20 +4,20 @@
 
 **Mục tiêu** · Bàn giao một workbook giúp người chấm đi từ nguồn dữ liệu đến từng kết quả. Mỗi bước cần có đầu vào, việc đã làm, đầu ra, số liệu kiểm tra và đường dẫn minh chứng. Đề xuất dùng Excel `.xlsx` vì dễ mở bảng, lọc và xem công thức. Nếu lớp công bố mẫu workbook riêng, dùng mẫu đó.
 
-**Tệp dự kiến** · `data/processed/workbook/Nhom31_Workbook_DS111.xlsx`. Đường dẫn này nằm trong thư mục dữ liệu cục bộ mà Git bỏ qua. Dùng lại phiên bản `DS111-W02-v1`, các báo cáo và notebook đã kiểm ở tuần 1–10. Tuần 11 tập trung hệ thống hóa bằng chứng và kiểm workbook.
+**Tệp bàn giao** · Workbook v1.0 dùng phiên bản dữ liệu `DS111-W02-v1` và các kết quả đã chốt ở tuần 1–10. Tệp nằm trong thư mục dữ liệu cục bộ mà Git bỏ qua. [Workbook Nhóm 31](../../data/processed/workbook/Nhom31_Workbook_DS111.xlsx) · [Tổng kết tuần 11](../../reports/tong_ket_tuan_11.md)
 
 ## Đối chiếu yêu cầu trong ảnh
 
 | Yêu cầu | Trạng thái hiện tại | Bằng chứng và phần cần bổ sung |
 | --- | --- | --- |
 | Có quy trình thu thập hoặc xây dựng bộ dữ liệu | **Đạt** | DS111 kết hợp bộ Kaggle có sẵn và Phongtro123 tự thu. Đợt Phongtro123 lưu 473 checkpoint, có 5.000 tin ứng viên và 4.979 tin sạch. Ghi rõ bước chọn phạm vi, lấy trường bắt buộc, lọc theo mã và lưu tệp. [Danh mục đầu vào](../../reports/danh_muc_du_lieu_tuan_01.csv) · [Nhật ký Phongtro123](../../reports/thu_thap_phongtro123.md) |
-| Nêu ưu, nhược điểm khi tự thu thập | **Có bằng chứng, cần viết thành mục riêng** | Ưu điểm gồm chủ động chọn phạm vi TP.HCM, loại tin, trường cần lấy và lưu checkpoint. Hạn chế gồm lấy từ trang danh sách theo một đợt, thiếu phường và dấu hiệu tiện nghi có thể xuất hiện trong văn bản phủ định. Phongtro123 được đối chiếu bổ sung 40 tin với checkpoint lưu trữ, cả 40 khớp giá, diện tích và khu vực. [Nhật ký Phongtro123](../../reports/thu_thap_phongtro123.md) · [Kiểm nguồn tuần 10](../../reports/tong_ket_tuan_10.md#2-độ-phủ-và-kiểm-nguồn) |
+| Nêu ưu, nhược điểm khi tự thu thập | **Đã ghi ở sheet 02** | Ưu điểm gồm chủ động chọn phạm vi TP.HCM, loại tin, trường cần lấy và lưu checkpoint. Hạn chế gồm lấy từ trang danh sách theo một đợt, thiếu phường và dấu hiệu tiện nghi có thể xuất hiện trong văn bản phủ định. Phongtro123 được đối chiếu bổ sung 40 tin với checkpoint lưu trữ, cả 40 khớp giá, diện tích và khu vực. [Nhật ký Phongtro123](../../reports/thu_thap_phongtro123.md) · [Kiểm nguồn tuần 10](../../reports/tong_ket_tuan_10.md#2-độ-phủ-và-kiểm-nguồn) |
 | Dữ liệu có sẵn trên Kaggle có minh chứng minh bạch | **Có hồ sơ truy vết** | Có URL, tài khoản phát hành `vanviethieuanh`, bản `v1`, ngày tải, tệp ZIP, SHA-256 và cách gắn `source_row` để đối chiếu về CSV gốc. Hồ sơ tuần 1 ghi CC0 theo metadata tại thời điểm thu. Tệp `hcm.csv` lưu có 9.733 dòng, trong khi mô tả nguồn được ghi nhận là 5.000. Dùng số dòng đo từ tệp và ghi rõ khác biệt. Đưa lịch sử này vào workbook. [Trang Kaggle](https://www.kaggle.com/datasets/vanviethieuanh/vietnam-house-rent-dataset) · [Hồ sơ xác minh tuần 1](../../reports/thu_thap.md) |
 | Có công việc bổ sung với dữ liệu có sẵn | **Đạt** | Đã sàng lọc tin phòng trọ, chuẩn hóa và lọc trùng, bổ sung Phongtro123, chia train/test theo nhóm, phân tích giá/m² và so sánh ba phương pháp dự đoán. Đây là các bước DS111 thực hiện trên đầu vào đã chọn. [Làm sạch và chia tập](../../reports/tong_ket_tuan_02.md) · [So sánh mô hình](../../reports/tong_ket_tuan_05.md) |
 | Dữ liệu có cấu trúc dạng bảng | **Đạt** | `rentals_clean.csv` có **10.119 dòng và 33 cột**, một dòng ứng với một tin trong bảng sạch. Các cột có nhóm mô tả, kết quả chuẩn hóa, khóa và trường truy vết. [Bảng sạch](../../data/processed/rentals_clean.csv) · [Hồ sơ phiên bản](../../reports/phien_ban_du_lieu.md) |
-| Hiểu cột, ý nghĩa và tần số | **Đạt về bằng chứng, cần gom vào workbook** | Đã có từ điển theo nguồn, thống kê khuyết, tần số theo nguồn/khu vực/nhóm diện tích và mô tả dấu hiệu tiện nghi. Workbook cần nêu phạm vi của từng bảng, kiểu và đơn vị của từng cột, cùng cách tính tỷ lệ. [Từ điển](../../reports/tu_dien_du_lieu.csv) · [Chất lượng EDA](../../reports/eda_chat_luong.csv) · [EDA khu vực](../../reports/eda_theo_khu_vuc.csv) · [Độ phủ từng trường](../../reports/tuan_10/do_phu_thuoc_tinh.csv) |
+| Hiểu cột, ý nghĩa và tần số | **Đã ghi ở sheet 04–05** | Workbook có từ điển 33 cột, kiểu, đơn vị, ý nghĩa, cách xử lý thiếu và vai trò. Các bảng tần số theo nguồn, khu vực và nhóm diện tích ghi phạm vi và mẫu số. [Từ điển](../../reports/tu_dien_du_lieu.csv) · [Chất lượng EDA](../../reports/eda_chat_luong.csv) · [EDA khu vực](../../reports/eda_theo_khu_vuc.csv) · [Độ phủ từng trường](../../reports/tuan_10/do_phu_thuoc_tinh.csv) |
 | Quy mô trên 200 mẫu | **Đạt** | Bộ sạch có **10.119 tin duy nhất theo `record_id`**, thuộc 9.718 nhóm. Train có 8.098 tin, test có 2.021 tin. 6.063 dòng dự đoán là kết quả của 3 phương pháp trên cùng 2.021 tin test. [Danh sách chia](../../data/processed/split.csv) · [Hồ sơ phiên bản](../../reports/phien_ban_du_lieu.md) |
-| Có workbook kèm theo để ghi từng quá trình | **Còn thiếu tệp bàn giao** | Workspace có 6 notebook, báo cáo từng tuần, hình và bảng CSV. Chưa thấy tệp workbook bảng tính dành cho việc tổng hợp toàn bộ quy trình. Đầu ra tuần 11 là workbook có mục lục và kiểm tra cuối. |
+| Có workbook kèm theo để ghi từng quá trình | **Đã tạo và kiểm bằng Excel** | Workbook có 10 sheet, nhật ký từng bước, bảng đối chiếu năm câu hỏi nghiên cứu và 8 phép kiểm. [Workbook Nhóm 31](../../data/processed/workbook/Nhom31_Workbook_DS111.xlsx) |
 
 Ảnh dùng ngưỡng **trên 200 mẫu**. Kết quả **234/10.119 tin** đạt mốc 8 trong 14 trường nghiệp vụ là phép kiểm với đề cương nội bộ, nên ghi riêng trong sheet chất lượng dữ liệu. Ảnh cho biết workbook được cộng điểm và thầy chấm theo xếp hạng. Đồ án nên cung cấp bằng chứng rõ cho từng mục để người chấm có thể kiểm. [Kết quả mốc 8 trường](../../reports/tuan_10/kiem_tra_8_thuoc_tinh.csv)
 
@@ -56,9 +56,9 @@ Ví dụ dòng nhật ký cho bước chuẩn hóa và lọc trùng.
 
 ## Nghiệm thu tuần 11
 
-- [ ] Workbook ghi đủ các giai đoạn **thu thập → làm sạch/lọc trùng → chia tập → EDA → mô hình/CV → test → báo cáo/Power BI**.
-- [ ] Có thông tin nguồn và phép kiểm Kaggle, cùng ưu/nhược điểm của Phongtro123 tự thu.
-- [ ] Có từ điển cột, kiểu và đơn vị, bảng tần số và khuyết với mẫu số rõ ràng.
-- [ ] Các mốc **10.119 sạch**, **8.098 train**, **2.021 test** và mẫu workbook **300 tin train** có nhãn phạm vi đúng.
-- [ ] Các bảng EDA, CV, test khớp nguồn, số làm tròn đúng và liên kết tới minh chứng hoạt động trong workspace.
-- [ ] Workbook mở được trên bản sao. Sheet nghiệm thu ghi trạng thái và thông tin bàn giao.
+- [x] Workbook ghi đủ các giai đoạn **thu thập → làm sạch/lọc trùng → chia tập → EDA → mô hình/CV → test → báo cáo/Power BI**.
+- [x] Có thông tin nguồn và phép kiểm Kaggle, cùng ưu/nhược điểm của Phongtro123 tự thu.
+- [x] Có từ điển cột, kiểu và đơn vị, bảng tần số và khuyết với mẫu số rõ ràng.
+- [x] Các mốc **10.119 sạch**, **8.098 train**, **2.021 test** và mẫu workbook **300 tin train** có nhãn phạm vi đúng.
+- [x] Đã đối chiếu các bảng EDA, CV và test với tệp nguồn, kiểm đích của các liên kết minh chứng trong workspace.
+- [x] Bản sao và tệp bàn giao mở được bằng Excel trên máy hiện tại. Sheet nghiệm thu ghi trạng thái mở trên máy khác là chờ kiểm.

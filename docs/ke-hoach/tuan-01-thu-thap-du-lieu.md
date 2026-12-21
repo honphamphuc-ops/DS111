@@ -22,7 +22,7 @@ Phạm vi gồm phòng trọ và phòng cho thuê tại TP.HCM, với giá thuê
 
 1. Trong `reports/thu_thap.md`, ghi người thực hiện, nguồn, ngày thu, loại tin, khu vực dự kiến và tiêu chí chấp nhận. Kiểm tra điều khoản sử dụng và `robots.txt` của nguồn trước khi thu thập. Nếu nguồn không phù hợp, ghi lý do và chọn bộ dữ liệu nhóm có quyền sử dụng, kèm nguồn gốc, thời điểm và phạm vi.
 2. Chọn khu vực có thể đối chiếu vài tin trên trang gốc. Xác nhận danh mục, vùng, mã khu vực, tên tham số lọc, tham số phân trang và đơn vị giá. Tên hiển thị có thể khác khóa lọc. Ghi cả hai để tuần 2 chuẩn hóa.
-3. Trong [script Chợ Tốt](../../scripts/crawl_chotot.py), kiểm tra `BASE`, `BASE_PARAMS`, `DISTRICT_PARAM`, `DISTRICTS` và thông tin liên hệ trong `HEADERS`. `DISTRICTS` ban đầu chưa có mã. Bắt đầu với `--no-bands`. Nếu cần bộ lọc giá sau này, xác nhận `PRICE_PARAM`, `PRICE_FMT` và phạm vi `PRICE_BANDS` trên mẫu riêng trước khi áp dụng rộng.
+3. Phương án Chợ Tốt dự kiến dùng tệp `crawl_chotot.py` nằm ngoài repository. Các tham số cần xác nhận khi xét phương án này gồm `BASE`, `BASE_PARAMS`, `DISTRICT_PARAM`, `DISTRICTS` và thông tin liên hệ trong `HEADERS`. Quy trình đã dùng cho đồ án lấy Kaggle và Phongtro123 theo danh mục đầu vào. [Kết quả thu thập thực tế](../../reports/tong_ket_tuan_01.md)
 4. Từ thư mục gốc, tạo môi trường nếu chưa có. Ghi phiên bản Python đã dùng và kiểm tra thư viện.
 
 ```powershell
