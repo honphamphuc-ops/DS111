@@ -5,7 +5,7 @@
 **Người thực hiện / rà soát:** Chưa được phân công  
 **Trạng thái** · Đã chốt tuần 1. Danh mục bàn giao gồm 5.265 ứng viên Kaggle và 5.000 ứng viên từ đợt thu Phongtro123.
 
-[Tổng kết tuần 1](tong_ket_tuan_01.md) · [Báo cáo đợt thu Phongtro123](thu_thap_phongtro123.md) · [Danh mục bàn giao](danh_muc_du_lieu_tuan_01.csv)
+[Tổng kết tuần 1](tong_ket_thu_thap_du_lieu.md) · [Báo cáo đợt thu Phongtro123](thu_thap_phongtro123.md) · [Danh mục bàn giao](danh_muc_nguon_du_lieu.csv)
 
 ## Kiểm tra Kaggle và mẫu thử Phongtro123 trong ngày 2–5
 
@@ -34,7 +34,7 @@ Tuần 1 dùng bộ dữ liệu đã công bố để hoàn thành quy trình ki
 
 ### Hồ sơ bàn giao cho tuần 2
 
-- [Danh mục dữ liệu tuần 1](danh_muc_du_lieu_tuan_01.csv) có hai tệp `selected`, gồm 5.265 dòng Kaggle và 5.000 dòng Phongtro123. Thời gian thu lịch sử của Kaggle chưa rõ. Ngày tải lại và khoảng ngày đăng nằm ở các cột riêng.
+- [Danh mục dữ liệu tuần 1](danh_muc_nguon_du_lieu.csv) có hai tệp `selected`, gồm 5.265 dòng Kaggle và 5.000 dòng Phongtro123. Thời gian thu lịch sử của Kaggle chưa rõ. Ngày tải lại và khoảng ngày đăng nằm ở các cột riêng.
 - [Nhật ký thu thập](nhat_ky_thu_thap.csv) ghi lượt tải Kaggle, hai trang thử và đợt thu 473 trang Phongtro123. Dùng cột `rows` trong danh mục bàn giao để tính số dòng ứng viên của từng tệp.
 - [Bảng độ phủ](do_phu_du_lieu.csv) và [bảng đối chiếu 50 dòng](../data/interim/kiem_tra_mau.csv) là căn cứ rà địa danh và ca bất thường.
 - [CSV ứng viên](../data/interim/kaggle_hcm_room_candidates.csv) là đầu vào tuần 2. Giữ `source_id` hiện có để truy vết, đổi `district_raw` sang nhãn chuẩn sau khi lập bảng ánh xạ và truy `source_row` sang [CSV gốc](../data/raw/open_datasets/kaggle_hcm_2019/contents/hcm.csv) khi cần tiêu đề hoặc địa chỉ. Cờ tuần 1 hỗ trợ rà trùng và làm sạch trong tuần 2.

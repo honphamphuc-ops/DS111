@@ -41,14 +41,14 @@ Sai số Random Forest cao ở hai đầu dải giá. Với nhóm dưới 2,5 tr
 
 ## Đối soát ngày 5 và bàn giao tuần 8
 
-Đã chạy lại **8 ô mã** trên bản sao và xác nhận **4 bảng CSV và 2 biểu đồ PNG** được tạo lại với cùng SHA-256. Notebook kiểm 6.063 dự đoán, 3 dòng điểm test, 90 dòng sai số theo nhóm, 10 ca rà nguồn, dấu phần dư và các ngưỡng 2,5, 3,5, 4,5 triệu đồng/tháng lấy từ train. [Notebook đã chạy](../notebooks/07_danh_gia.ipynb)
+Đã chạy lại **8 ô mã** trên bản sao và xác nhận **4 bảng CSV và 2 biểu đồ PNG** được tạo lại với cùng SHA-256. Notebook kiểm 6.063 dự đoán, 3 dòng điểm test, 90 dòng sai số theo nhóm, 10 ca rà nguồn, dấu phần dư và các ngưỡng 2,5, 3,5, 4,5 triệu đồng/tháng lấy từ train. [Notebook đã chạy](../notebooks/danh_gia_mo_hinh.ipynb)
 
 | Nội dung dùng cho báo cáo và slide | Tệp ưu tiên |
 | --- | --- |
 | Cỡ mẫu, phiên bản và cách chia theo nhóm | [Hồ sơ dữ liệu](phien_ban_du_lieu.md) · [Danh sách chia](../data/processed/split.csv) |
-| Phát hiện EDA và giải thích hai đặc trưng | [Tổng kết EDA](tong_ket_tuan_03.md) · [Báo cáo giải thích](giai_thich_mo_hinh.md) |
+| Phát hiện EDA và giải thích hai đặc trưng | [Tổng kết EDA](tong_ket_phan_tich_kham_pha.md) · [Báo cáo giải thích](giai_thich_mo_hinh.md) |
 | Điểm test cuối và bảng dùng để tính lại | [Điểm test](ket_qua_test.csv) · [6.063 dự đoán](../data/processed/test_predictions.csv) |
 | Sai số theo nhóm, hình và ví dụ ẩn danh | [Sai số theo nhóm](sai_so_theo_nhom.csv) · [Giá rao so với dự đoán](figures/thuc_te_vs_du_doan.png) · [Phần dư](figures/phan_du.png) · [Bảng rà nguồn](ra_soat_sai_so_test.csv) |
-| Cấu hình và cách chạy lại | [Hồ sơ cấu hình](../data/processed/models/model_config.json) · [Kế hoạch tuần 8](../docs/ke-hoach/tuan-08-bao-cao-va-thuyet-trinh.md) |
+| Cấu hình và cách chạy lại | [Hồ sơ cấu hình](../data/processed/models/model_config.json) · [Kế hoạch tuần 8](../docs/ke-hoach/bao-cao-va-thuyet-trinh.md) |
 
 Bảng gốc giữ giá và sai số theo VND/tháng. Khi trình bày, làm tròn MAE và RMSE đến đồng, R² đến ba chữ số thập phân và tỷ lệ giảm MAE đến một chữ số thập phân. Ghi đơn vị ngay trên slide nếu quy đổi giá sang nghìn hoặc triệu đồng. Tính các mức chênh từ số chưa làm tròn.

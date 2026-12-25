@@ -1,8 +1,8 @@
-# Bàn giao đặc trưng tuần 4 sang tuần 5
+# Bàn giao đặc trưng cho huấn luyện mô hình
 
 ## Phiên bản và tái lập
 
-- Phiên bản dữ liệu: `DS111-W02-v1`; notebook: [`04_dac_trung.ipynb`](../notebooks/04_dac_trung.ipynb).
+- Phiên bản dữ liệu: `DS111-W02-v1`; notebook: [`ky_thuat_dac_trung.ipynb`](../notebooks/ky_thuat_dac_trung.ipynb).
 - Đầu vào train: 8.098 dòng, 7.774 nhóm; Kaggle 4.120 dòng/3.796 nhóm, Phongtro123 3.978 dòng/3.978 nhóm.
 - Mọi `record_id` train nối một-một được với đúng một `price_vnd` và `group_id`; không có nhóm train giao với test.
 - SHA-256 `rentals_clean.csv`: `045acbd1327fe1e67ae2c415ad477f18ff3ce1525df9d496f71174e20acc898c`.
@@ -22,15 +22,15 @@
 
 - Gọi `make_model_pipeline(estimator)` mới cho từng fold. `StandardScaler` cho diện tích, điền hạng mục thiếu khu vực bằng `__UNKNOWN__`, one-hot `district` với `handle_unknown='ignore'`.
 - Mọi bước học từ dữ liệu phải fit trong pipeline trên phần huấn luyện của fold; không fit trước khi chia fold. Khu vực chưa thấy được bỏ qua an toàn, không làm thay đổi thứ tự dòng.
-- Đã kiểm thử dữ liệu giả cho đầu vào thiếu giá/metadata, diện tích lỗi, khu vực thiếu/mới, ngày thiếu/sai, dự đoán hữu hạn và thứ tự đầu ra. Không huấn luyện/đánh giá mô hình thật trong tuần 4.
+- Đã kiểm thử dữ liệu giả cho đầu vào thiếu giá/metadata, diện tích lỗi, khu vực thiếu/mới, ngày thiếu/sai, dự đoán hữu hạn và thứ tự đầu ra. Các ca kiểm xác minh cách tiền xử lý và dự đoán trên dữ liệu giả.
 
-## Quy trình đề xuất cho tuần 5
+## Quy trình huấn luyện và kiểm định chéo
 
 1. Nối `price_vnd` và `group_id` vào bảng đặc trưng bằng `record_id`, kiểm nối `one_to_one`; chỉ dùng các dòng train.
 2. Tạo một danh sách 5 fold bằng `GroupKFold(n_splits=5)` trên 8.098 dòng train với `group_id`; lưu vào `data/processed/train_folds.csv` để mọi phương pháp dùng cùng fold. Xác nhận không có nhóm giao giữa phần huấn luyện và validation mỗi fold.
 3. Mỗi fold: mô hình cơ sở dự đoán trung vị `price_vnd` theo `district` từ phần train fold, và trung vị toàn phần train fold cho khu vực chưa gặp. So sánh Ridge và Random Forest trên cùng fold; tạo pipeline mới và fit tiền xử lý chỉ trên phần train fold.
 4. Chọn theo MAE trên giá VND/tháng; ghi thêm RMSE/R² nếu phù hợp và độ lệch giữa các fold. Thử `posted_year`/`posted_month` hoặc tiện nghi chỉ trên tập con có dữ liệu, với cùng fold được lọc theo phạm vi và bộ tối thiểu đối chứng trên cùng tập con.
-5. Giữ test nguyên trạng đến tuần 7; không dùng test để chọn đặc trưng, tham số hay mô hình.
+5. Giữ test riêng cho đánh giá cuối. Chọn đặc trưng, tham số và mô hình trên tập train.
 
 ## Đầu ra liên quan
 

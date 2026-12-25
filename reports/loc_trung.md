@@ -20,4 +20,4 @@ Tỷ lệ đề xuất có đủ căn cứ để gộp trong lần rà này là 
 
 ## Bàn giao ngày 5
 
-Mỗi dòng trong bộ sau lọc trùng có một `cluster_id` riêng. Có **310 nhóm địa chỉ Kaggle** có từ hai dòng trở lên, gồm 711 dòng, được gắn `group_id` chung để giữ các tin cùng địa chỉ trong một tập khi chia dữ liệu. Các dòng không đủ chi tiết địa chỉ dùng nhóm theo mã cụm. Cách chia theo nhóm giúp hạn chế rò rỉ giữa các tập khi xác định được địa chỉ. [Kế hoạch tuần 2](../docs/ke-hoach/tuan-02-lam-sach-chuan-hoa.md) · [Notebook đã chạy](../notebooks/02_lam_sach.ipynb)
+Mỗi dòng trong bộ sau lọc trùng có một `cluster_id` riêng. Có **310 nhóm địa chỉ Kaggle** có từ hai dòng trở lên, gồm 711 dòng, được gắn `group_id` chung để giữ các tin cùng địa chỉ trong một tập khi chia dữ liệu. Các dòng không đủ chi tiết địa chỉ dùng nhóm theo mã cụm. Cách chia theo nhóm giúp hạn chế rò rỉ giữa các tập khi xác định được địa chỉ. [Kế hoạch tuần 2](../docs/ke-hoach/lam-sach-chuan-hoa.md) · [Notebook đã chạy](../notebooks/lam_sach_va_chia_tap.ipynb)

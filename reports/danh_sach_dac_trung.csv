@@ -12,8 +12,8 @@ area_raw,both,numeric raw input,Dùng giá trị chuẩn hóa `area_m2`; không 
 price_vnd,both,numeric target,Nhãn bắt buộc cho huấn luyện/đánh giá; không dùng làm đầu vào.,no,Giá rao VND/tháng là mục tiêu dự đoán.,no
 area_m2,both,numeric,"Bắt buộc hữu hạn và > 0; báo lỗi đầu vào thiếu/sai, không tự thay bằng 0.",yes,"Đặc trưng số chính, đủ dữ liệu trên hai nguồn.",yes
 price_period_status,both,categorical metadata,Giữ để diễn giải độ chắc chắn đơn vị; không dùng làm đặc trưng.,no,Phân biệt giả định tháng của Kaggle và giá tháng của Phongtro123; có thể mã hóa nguồn.,conditional
-district_raw,both,categorical raw input,Chuẩn hóa theo quy tắc tuần 2 rồi dùng `district`; không tự học từ nhãn thô.,no,Giữ đối soát nhãn gốc; mô hình dùng tên khu vực chuẩn.,conditional
-district,both,categorical,Thiếu/nhãn lạ phải được xử lý rõ trong pipeline; không bỏ dòng âm thầm.,yes,Đặc trưng phân loại chính; giữ riêng nhãn Thủ Đức lịch sử theo chuẩn hóa tuần 2.,yes
+district_raw,both,categorical raw input,Chuẩn hóa theo bảng ánh xạ địa bàn rồi dùng `district`; không tự học từ nhãn thô.,no,Giữ đối soát nhãn gốc; mô hình dùng tên khu vực chuẩn.,conditional
+district,both,categorical,Thiếu/nhãn lạ phải được xử lý rõ trong pipeline; không bỏ dòng âm thầm.,yes,Đặc trưng phân loại chính; giữ riêng nhãn Thủ Đức lịch sử theo quy tắc chuẩn hóa địa bàn.,yes
 raw_ref,both,path metadata,Giữ để truy vết; không dùng trong mô hình.,no,Tham chiếu CSV/checkpoint nguồn.,no
 ward,Kaggle only,categorical,Giữ thiếu; hiện 16/4.120 tin Kaggle thiếu và Phongtro123 không có trường này.,candidate,Thử nghiệm phụ chỉ trên Kaggle; không điền phường giả cho nguồn còn lại.,conditional
 posted_at_raw,both,text provenance,Giữ nguyên để kiểm tra; dùng ngày chuẩn hóa nếu thử thời gian.,no,Chuỗi gốc có thể là nhãn tương đối hoặc chưa phân tích được.,no

@@ -62,7 +62,7 @@ REQUIRED = {
 
 
 def load_selected(root=ROOT):
-    manifest = pd.read_csv(root / "reports/danh_muc_du_lieu_tuan_01.csv", keep_default_na=False)
+    manifest = pd.read_csv(root / "reports/danh_muc_nguon_du_lieu.csv", keep_default_na=False)
     selected = manifest.loc[manifest["status"].eq("selected")]
     if len(selected) != len(REQUIRED) or set(selected["source"]) != REQUIRED.keys():
         raise ValueError("Expected one selected Kaggle file and one selected Phongtro123 file")

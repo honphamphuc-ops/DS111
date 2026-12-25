@@ -28,14 +28,14 @@ MAE từng fold trong bảng tính theo đồng/tháng và làm tròn đến đ�
 
 Đã khớp lại ba phương pháp trên toàn bộ 8.098 tin train. Bảng trung vị lưu giá dự phòng cho khu vực thiếu hoặc mới. Hai tệp `.joblib` chứa cả tiền xử lý và mô hình. Tệp cấu hình ghi thứ tự cột, tham số, phiên bản thư viện và SHA-256 của các đầu vào, bảng fold, dự đoán ngoài fold và mô hình đã lưu. [Mốc trung vị](../data/processed/models/district_median.json) · [Pipeline Ridge](../data/processed/models/ridge.joblib) · [Pipeline Random Forest](../data/processed/models/random_forest.joblib)
 
-Một phiên Python mới đã nạp cả ba phương pháp và đối chiếu dự đoán trước và sau khi lưu. Ca kiểm gồm bốn tin train và một khu vực giả lập, chỉ dùng `area_m2` và `district`. [Notebook đã chạy](../notebooks/05_mo_hinh.ipynb)
+Một phiên Python mới đã nạp cả ba phương pháp và đối chiếu dự đoán trước và sau khi lưu. Ca kiểm gồm bốn tin train và một khu vực giả lập, chỉ dùng `area_m2` và `district`. [Notebook đã chạy](../notebooks/huan_luyen_mo_hinh.ipynb)
 
-- **Tuần 6** dùng cấu hình Random Forest, danh sách fold và dự đoán ngoài fold để tái tạo mô hình trên phần huấn luyện của mỗi fold và đo độ quan trọng trên validation. [Kế hoạch tuần 6](../docs/ke-hoach/tuan-06-giai-thich-mo-hinh.md)
-- **Tuần 7** dùng ba tệp mô hình đã khớp trên toàn bộ train để đánh giá cùng tập test. [Kế hoạch đánh giá cuối](../docs/ke-hoach-8-tuan.md#tuần-7--đánh-giá-kết-luận-và-hạn-chế)
+- **Tuần 6** dùng cấu hình Random Forest, danh sách fold và dự đoán ngoài fold để tái tạo mô hình trên phần huấn luyện của mỗi fold và đo độ quan trọng trên validation. [Kế hoạch tuần 6](../docs/ke-hoach/giai-thich-mo-hinh.md)
+- **Tuần 7** dùng ba tệp mô hình đã khớp trên toàn bộ train để đánh giá cùng tập test. [Kế hoạch đánh giá cuối](../docs/ke-hoach/danh-gia-va-ket-luan.md)
 
 ## Chạy lại
 
-Mở `notebooks/05_mo_hinh.ipynb` với môi trường Python của dự án và chạy toàn bộ ô theo thứ tự. Có thể chạy mã của notebook từ PowerShell ở thư mục gốc dự án bằng `.venv` hiện có.
+Mở `notebooks/huan_luyen_mo_hinh.ipynb` với môi trường Python của dự án và chạy toàn bộ ô theo thứ tự. Có thể chạy mã của notebook từ PowerShell ở thư mục gốc dự án bằng `.venv` hiện có.
 
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'
@@ -43,7 +43,7 @@ $env:PYTHONIOENCODING = 'utf-8'
 import json
 from pathlib import Path
 
-notebook = json.loads(Path('notebooks/05_mo_hinh.ipynb').read_text(encoding='utf-8'))
+notebook = json.loads(Path('notebooks/huan_luyen_mo_hinh.ipynb').read_text(encoding='utf-8'))
 state = {'__name__': '__main__'}
 for cell in notebook['cells']:
     if cell['cell_type'] == 'code':

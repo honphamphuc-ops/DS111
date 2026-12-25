@@ -48,6 +48,6 @@ Phần dư bằng giá rao thực trừ giá dự đoán. Phần dư dương cho
 | Random Forest trên test Kaggle | **1.020 tin**, MAE **747.289 đồng/tháng**. |
 | Random Forest ở nhóm giá test dưới 2,5 triệu | **407 tin**, MAE **860.047 đồng/tháng**. |
 
-Random Forest là mô hình được chọn qua kiểm định chéo. Trên tập test, mô hình đạt RMSE **928.908 đồng/tháng**, R² **0,526**, và MAE thấp hơn mốc Trung vị khu vực **25,8%**. Xuất lại hai CSV vào thư mục khác cho mã SHA-256 trùng với hai CSV bàn giao. [Đánh giá tuần 7](tong_ket_tuan_07.md)
+Random Forest là mô hình được chọn qua kiểm định chéo. Trên tập test, mô hình đạt RMSE **928.908 đồng/tháng**, R² **0,526**, và MAE thấp hơn mốc Trung vị khu vực **25,8%**. Xuất lại hai CSV vào thư mục khác cho mã SHA-256 trùng với hai CSV bàn giao. [Đánh giá tuần 7](tong_ket_danh_gia_mo_hinh.md)
 
 Đã mở lại tệp `.pbix` bàn giao và làm mới từ đường dẫn gốc. Mình cũng chạy **Refresh** trên một bản sao dự án nguồn với `pDataFolder` trỏ vào thư mục CSV thứ hai. Cả hai lần kiểm đều cho 8.098 tin train, 2.021 tin test, 1.944 nhóm test, 6.063 dự đoán và MAE Random Forest 681.234 đồng/tháng.

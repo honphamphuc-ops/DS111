@@ -4,7 +4,7 @@ Ngày 5 đã chốt bộ dữ liệu sau làm sạch và danh sách chia tập c
 
 ## Nguồn và cách chia
 
-Hai nguồn đầu vào là 5.265 ứng viên Kaggle và 5.000 ứng viên Phongtro123 có `status=selected`. Sau làm sạch và lọc trùng, bộ chia tập gồm 5.140 dòng Kaggle và 4.979 dòng Phongtro123. [Danh mục nguồn và SHA-256 đầu vào](danh_muc_du_lieu_tuan_01.csv) · [Báo cáo lọc trùng](loc_trung.md)
+Hai nguồn đầu vào là 5.265 ứng viên Kaggle và 5.000 ứng viên Phongtro123 có `status=selected`. Sau làm sạch và lọc trùng, bộ chia tập gồm 5.140 dòng Kaggle và 4.979 dòng Phongtro123. [Danh mục nguồn và SHA-256 đầu vào](danh_muc_nguon_du_lieu.csv) · [Báo cáo lọc trùng](loc_trung.md)
 
 Dữ liệu được sắp theo `record_id` trước khi chạy `GroupShuffleSplit(n_splits=1, test_size=0.20, random_state=42)` với khóa `group_id`. Tỷ lệ 20% tính trên số nhóm. Mỗi nhóm được đưa trọn vào một tập. [Mã chia tập](../scripts/split_rentals.py)
 
@@ -20,15 +20,15 @@ Các nhóm nhiều dòng dựa trên địa chỉ Kaggle nhận diện được.
 
 ## Khóa phiên bản và tái lập
 
-Môi trường chạy gồm Python 3.14.5, pandas 3.1.2, NumPy 2.5.5, scikit-learn 1.9.1, SciPy 1.18.1, NetworkX 3.7, RapidFuzz 3.14.7 và Unidecode 1.4.0. Chạy lại các ô Python của notebook theo thứ tự ngày 1–5 để tái lập quy trình. Phiên bản `DS111-W02-v1` được nhận diện bằng các SHA-256 bên dưới. [Notebook đã chạy](../notebooks/02_lam_sach.ipynb) · [Thư viện dự án](../requirements.txt)
+Môi trường chạy gồm Python 3.14.5, pandas 3.1.2, NumPy 2.5.5, scikit-learn 1.9.1, SciPy 1.18.1, NetworkX 3.7, RapidFuzz 3.14.7 và Unidecode 1.4.0. Chạy lại các ô Python của notebook theo thứ tự ngày 1–5 để tái lập quy trình. Phiên bản `DS111-W02-v1` được nhận diện bằng các SHA-256 bên dưới. [Notebook đã chạy](../notebooks/lam_sach_va_chia_tap.ipynb) · [Thư viện dự án](../requirements.txt)
 
 | Tệp | SHA-256 |
 | --- | --- |
 | [Bộ dữ liệu sau lọc trùng](../data/processed/rentals_clean.csv) | `045acbd1327fe1e67ae2c415ad477f18ff3ce1525df9d496f71174e20acc898c` |
 | [Danh sách chia tập](../data/processed/split.csv) | `47666b694a7f4d246eca372fd94c8aad1b844272f29fbe954b36c0ed217e8853` |
-| [Danh mục đầu vào](danh_muc_du_lieu_tuan_01.csv) | `aecbb07901488df10d644559e5b6a3dcf6db0cd432c0826d22ca34cc65433ae9` |
+| [Danh mục đầu vào](danh_muc_nguon_du_lieu.csv) | `aecbb07901488df10d644559e5b6a3dcf6db0cd432c0826d22ca34cc65433ae9` |
 | [Nhãn rà cặp trùng](../data/processed/dedup_pairs_labeled.csv) | `bc31848579ff25ab676c699cd16664a104f7c1d0e443c55bedcd143dd339a3b1` |
-| [Quy tắc chuẩn hóa](../scripts/standardize_rentals.py) | `534df5b30daca9dbb103c85ec2111ae1f56d969179866268744db2073cf03937` |
+| [Quy tắc chuẩn hóa](../scripts/standardize_rentals.py) | `508d07c9f6816d0a6d46ae664a6405b38b22169bc2464905619a3d122533582b` |
 | [Quy tắc lọc trùng](../scripts/deduplicate_rentals.py) | `2f1b3907591945d9e53c0fae253a1494f341fd51f3befb907821e84a0231d51d` |
 | [Quy tắc chia tập](../scripts/split_rentals.py) | `d2c1bde9bd0aa52ecb7f09d00502373a868773fd1d75b25bdf91e8042b89994a` |
 
